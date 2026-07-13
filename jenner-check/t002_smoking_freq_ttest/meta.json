@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_smoking_freq_ttest",
+  "source_file": "Full_Regression_Project.sas",
+  "source_blob_sha": "5e3201f918f0b06880a96845ef418f329c3f2e40",
+  "source_commit": "6d759a34e86f19db905145bc09c728098920998c",
+  "notes": "Author's PROC FREQ of SMOKER_DIFF (smoking-status change) and PROC TTEST comparing baseline BMI by follow-up completion. Same mock-cohort prelude."
+}

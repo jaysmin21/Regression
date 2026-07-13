@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_bmi_diff_prep",
+  "source_file": "Full_Regression_Project.sas",
+  "source_blob_sha": "5e3201f918f0b06880a96845ef418f329c3f2e40",
+  "source_commit": "6d759a34e86f19db905145bc09c728098920998c",
+  "notes": "Author's data read + baseline/follow-up MERGE + ARRAY-based difference variables (BMI_Diff etc.), then PROC PRINT of the analysis set. External infile reads swapped to inline datalines over a 40-subject mock cohort; libname project -> WORK. Logic unchanged."
+}

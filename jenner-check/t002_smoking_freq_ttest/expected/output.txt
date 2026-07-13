@@ -1,0 +1,36 @@
+                                          Subjects Who Changed Smoking Status                                           
+
+                                                   The FREQ Procedure
+
+                                         Cumulative    Cumulative
+SMOKER_Diff    Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------------
+-1                     9    100.00            9       100.00
+                 Baseline BMI Comparison Between Subjects who Completed Follow-Up and Those who Did Not                 
+
+                The TTEST Procedure                 
+                   Variable:  BMI                   
+
+FUP_COMPLETE         N      Mean   Std Dev   Std Err
+------------  --------  --------  --------  --------
+1                   35   29.3971    5.1427    0.8693
+0                    5   28.8800    3.7798    1.6904
+Diff (1-2)                0.5171                    
+
+FUP_COMPLETE  Lower CL Mean      Mean  Upper CL Mean  Lower CL Std Dev   Std Dev  Upper CL Std Dev
+------------  -------------  --------  -------------  ----------------  --------  ----------------
+1                   27.6306   29.3971        31.1637            4.1598    5.1427            6.7380
+0                   24.1867   28.8800        33.5733            2.2646    3.7798           10.8615
+Diff (1-2)          -4.3383    0.5171         5.3725            4.0999    5.0167            6.4654
+
+Method         Variances        DF   t Value  Pr > |t|
+-------------  ---------  --------  --------  --------
+Pooled         Equal            38      0.22    0.8304
+Satterthwaite  Unequal         6.3      0.27    0.7942
+
+   Equality of Variances    
+
+Method     F Value    Pr > F
+--------  --------  --------
+Folded F      1.85    0.5856
+

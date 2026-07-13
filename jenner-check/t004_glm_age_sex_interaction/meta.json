@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_glm_age_sex_interaction",
+  "source_file": "Full_Regression_Project.sas",
+  "source_blob_sha": "5e3201f918f0b06880a96845ef418f329c3f2e40",
+  "source_commit": "6d759a34e86f19db905145bc09c728098920998c",
+  "notes": "Author's PROC GLM with the AGE|SEX interaction term and LSMEANS (Tukey-adjusted). Same mock-cohort prelude."
+}

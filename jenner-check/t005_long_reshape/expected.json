@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-07-13T08:39:51.554541+00:00",
+  "_captured_run_id": "r_403a6e27e29e4b77bce2b6d654c14931",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote project.analysis (40 rows, 23 columns).",
+    "NOTE: Wrote PROJECT.LONG (70 rows, 11 columns).",
+    "NOTE: PROC PRINT completed: 30 observations printed, 11 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

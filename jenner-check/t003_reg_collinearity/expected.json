@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-07-13T08:39:51.554541+00:00",
+  "_captured_run_id": "r_4fb1326e5c0448b58af1474f6fbd787d",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote project.analysis (40 rows, 23 columns).",
+    "NOTE: PROC REG data=PROJECT.analysis",
+    "NOTE: PROC REG: processed 1 job(s) in batch"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
