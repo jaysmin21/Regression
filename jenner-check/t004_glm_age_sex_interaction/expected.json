@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-07-13T08:39:51.554541+00:00",
+  "_captured_run_id": "r_29bfe9ccbcd64329bd214bf4b05c7909",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote project.analysis (40 rows, 23 columns).",
+    "NOTE: PROC GLM data=PROJECT.analysis",
+    "NOTE: PROC GLM statement used."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

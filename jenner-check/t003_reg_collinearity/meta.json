@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_reg_collinearity",
+  "source_file": "Full_Regression_Project.sas",
+  "source_blob_sha": "5e3201f918f0b06880a96845ef418f329c3f2e40",
+  "source_commit": "6d759a34e86f19db905145bc09c728098920998c",
+  "notes": "Author's three PROC REG models predicting BMI_DIFF with TOL / VIF / COLLIN collinearity diagnostics. Same mock-cohort prelude."
+}

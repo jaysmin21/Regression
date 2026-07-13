@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_long_reshape",
+  "source_file": "Full_Regression_Project.sas",
+  "source_blob_sha": "5e3201f918f0b06880a96845ef418f329c3f2e40",
+  "source_commit": "6d759a34e86f19db905145bc09c728098920998c",
+  "notes": "Author's reshape from one-row-per-subject to two-records-per-ID long format via 7 paired ARRAYs and OUTPUT in a DO loop; EXAM formatted Baseline/Follow-up. Same mock-cohort prelude."
+}

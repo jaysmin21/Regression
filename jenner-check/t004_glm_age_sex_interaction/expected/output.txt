@@ -1,0 +1,48 @@
+                                    Predicting BMI Difference from Change Variables                                     
+                                                  Age*Sex Interaction                                                   
+
+                           The GLM Procedure                            
+                      Dependent Variable: bmi_diff                      
+
+Source               DF  Sum of Squares  Mean Square   F Value    Pr > F
+-------------  --------  --------------  -----------  --------  --------
+age                   1         8.59767      8.59767      3.26    0.0827
+sex                   1        11.13789     11.13789      4.22    0.0501
+cigs_diff             1         1.45138      1.45138      0.55    0.4650
+smoker_diff           1         2.76306      2.76306      1.05    0.3156
+diabetes_diff         1        15.66114     15.66114      5.93    0.0220
+diabp_diff            1        10.31700     10.31700      3.91    0.0587
+sysbp_diff            1         1.81491      1.81491      0.69    0.4145
+age:sex               1        10.96887     10.96887      4.16    0.0518
+Error                26        68.61523      2.63905                    
+
+Root MSE           1.62451    R-Square            0.4004
+Adj R-Sq            0.2159
+
+                    Parameter Estimates                     
+
+Parameter       Estimate  Standard Error   t Value  Pr > |t|
+--------------  --------  --------------  --------  --------
+(Intercept)     -3.59627         1.92644     -1.87    0.0732
+age              0.07616         0.04220      1.80    0.0827
+sex1             5.02667         2.44682      2.05    0.0501
+cigs_diff       -0.07305         0.09850     -0.74    0.4650
+smoker_diff0     1.51201         1.47768      1.02    0.3156
+diabetes_diff1  -2.07601         0.85220     -2.44    0.0220
+diabp_diff       0.14244         0.07204      1.98    0.0587
+sysbp_diff      -0.04605         0.05553     -0.83    0.4145
+age:sex1        -0.10601         0.05200     -2.04    0.0518
+
+Least Squares Means for SMOKER_Diff
+
+Level       LSMean  Standard Error
+--------  --------  --------------
+-1         -1.0452          1.1667
+0           0.4668          0.5474
+
+Differences of Least Squares Means for SMOKER_Diff (Adjustment for Multiple Comparisons: Tukey)
+
+Comparison  Estimate  Standard Error   t Value  Pr > |t|     Adj P
+----------  --------  --------------  --------  --------  --------
+-1 - 0       -1.5120          1.4777     -1.02    0.3156    0.3156
+
